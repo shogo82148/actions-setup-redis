@@ -3,6 +3,38 @@
     "arch": "arm64",
     "distribution": "redis",
     "os": "darwin",
+    "sha256": "0403b9b224972066379e70eba016b15149b93f8424591ab6c584fa72c466293a",
+    "url": "https://github.com/shogo82148/build-redis/releases/download/redis-8.12.1-20261205142448/redis-8.12.1-darwin-arm64.tar.zstd",
+    "version": "8.12.1"
+  },
+  {
+    "arch": "x64",
+    "distribution": "redis",
+    "os": "darwin",
+    "sha256": "5f29787cf6c9d54cbca1a8481995c25d3da3c5655aa29ba7645080af396be738",
+    "url": "https://github.com/shogo82148/build-redis/releases/download/redis-8.12.1-20261205142448/redis-8.12.1-darwin-x64.tar.zstd",
+    "version": "8.12.1"
+  },
+  {
+    "arch": "arm64",
+    "distribution": "redis",
+    "os": "linux",
+    "sha256": "99f87ad2e6a4cf338f97649bcb3629e84adf71ed8e8a7929495c24c8307879e7",
+    "url": "https://github.com/shogo82148/build-redis/releases/download/redis-8.12.1-20261205142448/redis-8.12.1-linux-arm64.tar.zstd",
+    "version": "8.12.1"
+  },
+  {
+    "arch": "x64",
+    "distribution": "redis",
+    "os": "linux",
+    "sha256": "4ee851fa38bb0f3a7043018463ae55817389180131cac38630c2ae16f91a4789",
+    "url": "https://github.com/shogo82148/build-redis/releases/download/redis-8.12.1-20261205142448/redis-8.12.1-linux-x64.tar.zstd",
+    "version": "8.12.1"
+  },
+  {
+    "arch": "arm64",
+    "distribution": "redis",
+    "os": "darwin",
     "sha256": "d83e8665c1788bea04626e28ab725fea77dd774c3a8645ce2e1210b1b294c138",
     "url": "https://github.com/shogo82148/build-redis/releases/download/redis-8.12.0-20261122235825/redis-8.12.0-darwin-arm64.tar.zstd",
     "version": "8.12.0"
@@ -30,6 +62,38 @@
     "sha256": "b7f65f42fd49fd10a238c4be881c24d647c5d6eaa79b75af58e2b0d8148e5fa5",
     "url": "https://github.com/shogo82148/build-redis/releases/download/redis-8.12.0-20261122235825/redis-8.12.0-linux-x64.tar.zstd",
     "version": "8.12.0"
+  },
+  {
+    "arch": "arm64",
+    "distribution": "redis",
+    "os": "darwin",
+    "sha256": "8a9c1ce65c9d9bb2401addc2211c7e1a082264ababddb4186f18db59415e40ca",
+    "url": "https://github.com/shogo82148/build-redis/releases/download/redis-8.10.4-20261205142448/redis-8.10.4-darwin-arm64.tar.zstd",
+    "version": "8.10.4"
+  },
+  {
+    "arch": "x64",
+    "distribution": "redis",
+    "os": "darwin",
+    "sha256": "067a5d5319d65a56529981fc4b1fafaa1f2769782f46046a113b889499858f67",
+    "url": "https://github.com/shogo82148/build-redis/releases/download/redis-8.10.4-20261205142448/redis-8.10.4-darwin-x64.tar.zstd",
+    "version": "8.10.4"
+  },
+  {
+    "arch": "arm64",
+    "distribution": "redis",
+    "os": "linux",
+    "sha256": "e806c7745becc7c31010684f97632d8b0b0f8e0bee9d3e5aeb30c9627cf408eb",
+    "url": "https://github.com/shogo82148/build-redis/releases/download/redis-8.10.4-20261205142448/redis-8.10.4-linux-arm64.tar.zstd",
+    "version": "8.10.4"
+  },
+  {
+    "arch": "x64",
+    "distribution": "redis",
+    "os": "linux",
+    "sha256": "ea18647a1d3e6caa800731439357b57445438d81a70abcf6b43d936f2ab28753",
+    "url": "https://github.com/shogo82148/build-redis/releases/download/redis-8.10.4-20261205142448/redis-8.10.4-linux-x64.tar.zstd",
+    "version": "8.10.4"
   },
   {
     "arch": "arm64",
@@ -158,6 +222,38 @@
     "sha256": "27b538abb7f3b3994751dceecdd2e67a5047b9eb50cd89edea732f54eeab0ac7",
     "url": "https://github.com/shogo82148/build-redis/releases/download/redis-8.10.0-20260729202338/redis-8.10.0-linux-x64.tar.zstd",
     "version": "8.10.0"
+  },
+  {
+    "arch": "arm64",
+    "distribution": "redis",
+    "os": "darwin",
+    "sha256": "7957df06015dfbe461e710d3f9a85e3a00fb5b0d05b42efacbe9c5d65fac705f",
+    "url": "https://github.com/shogo82148/build-redis/releases/download/redis-8.8.5-20261205142448/redis-8.8.5-darwin-arm64.tar.zstd",
+    "version": "8.8.5"
+  },
+  {
+    "arch": "x64",
+    "distribution": "redis",
+    "os": "darwin",
+    "sha256": "45b00015462723c298926028d5a38b63dab269d052dd5b81057ff475f57aa6ee",
+    "url": "https://github.com/shogo82148/build-redis/releases/download/redis-8.8.5-20261205142448/redis-8.8.5-darwin-x64.tar.zstd",
+    "version": "8.8.5"
+  },
+  {
+    "arch": "arm64",
+    "distribution": "redis",
+    "os": "linux",
+    "sha256": "ee316fb102f1ded344162d7d13b929a8a925191a6d6c8037f2c436564db144de",
+    "url": "https://github.com/shogo82148/build-redis/releases/download/redis-8.8.5-20261205142448/redis-8.8.5-linux-arm64.tar.zstd",
+    "version": "8.8.5"
+  },
+  {
+    "arch": "x64",
+    "distribution": "redis",
+    "os": "linux",
+    "sha256": "04f6d60c626717f61657265b5e448755a9be76f72b26a646e470a92a22f68848",
+    "url": "https://github.com/shogo82148/build-redis/releases/download/redis-8.8.5-20261205142448/redis-8.8.5-linux-x64.tar.zstd",
+    "version": "8.8.5"
   },
   {
     "arch": "arm64",
@@ -318,6 +414,38 @@
     "sha256": "eabbf09fa3b0a5f363725679b934e5b9c126065ef0e2c65edd733dc346bc14a3",
     "url": "https://github.com/shogo82148/build-redis/releases/download/redis-8.8.0-20260526040747/redis-8.8.0-linux-x64.tar.zstd",
     "version": "8.8.0"
+  },
+  {
+    "arch": "arm64",
+    "distribution": "redis",
+    "os": "darwin",
+    "sha256": "7532a2aa8f1776f6ae851ad45947834f5c08bfec015d5e68479fdc58751f78e0",
+    "url": "https://github.com/shogo82148/build-redis/releases/download/redis-8.6.9-20261205142448/redis-8.6.9-darwin-arm64.tar.zstd",
+    "version": "8.6.9"
+  },
+  {
+    "arch": "x64",
+    "distribution": "redis",
+    "os": "darwin",
+    "sha256": "ec76db19e74b3c7a8b68e70d19cb56c171ec79beb95c7aef13ece965d270f2bb",
+    "url": "https://github.com/shogo82148/build-redis/releases/download/redis-8.6.9-20261205142448/redis-8.6.9-darwin-x64.tar.zstd",
+    "version": "8.6.9"
+  },
+  {
+    "arch": "arm64",
+    "distribution": "redis",
+    "os": "linux",
+    "sha256": "4007a26b62bef5f9a9da1ae06634550a5c6f551fdb35b95a8964b3ee67e98255",
+    "url": "https://github.com/shogo82148/build-redis/releases/download/redis-8.6.9-20261205142448/redis-8.6.9-linux-arm64.tar.zstd",
+    "version": "8.6.9"
+  },
+  {
+    "arch": "x64",
+    "distribution": "redis",
+    "os": "linux",
+    "sha256": "01a5a12c4b4a82f6af06f97acc51942df6c2576071b3877e0057eb545a6ee334",
+    "url": "https://github.com/shogo82148/build-redis/releases/download/redis-8.6.9-20261205142448/redis-8.6.9-linux-x64.tar.zstd",
+    "version": "8.6.9"
   },
   {
     "arch": "arm64",
@@ -611,6 +739,38 @@
     "arch": "arm64",
     "distribution": "redis",
     "os": "darwin",
+    "sha256": "3104807ec582f72843db1c5df280bb406c60aca71c9f90f9c616647a9ed13cc1",
+    "url": "https://github.com/shogo82148/build-redis/releases/download/redis-8.4.9-20261205143813/redis-8.4.9-darwin-arm64.tar.zstd",
+    "version": "8.4.9"
+  },
+  {
+    "arch": "x64",
+    "distribution": "redis",
+    "os": "darwin",
+    "sha256": "8e52047e47b94c98045020ae1e0cce0331e6815ec8fe9d049abe411bbf33eba4",
+    "url": "https://github.com/shogo82148/build-redis/releases/download/redis-8.4.9-20261205143813/redis-8.4.9-darwin-x64.tar.zstd",
+    "version": "8.4.9"
+  },
+  {
+    "arch": "arm64",
+    "distribution": "redis",
+    "os": "linux",
+    "sha256": "984fa1845d39e678e569241b24e7eff7a40cfcbed863fcca66a10106030f4235",
+    "url": "https://github.com/shogo82148/build-redis/releases/download/redis-8.4.9-20261205143813/redis-8.4.9-linux-arm64.tar.zstd",
+    "version": "8.4.9"
+  },
+  {
+    "arch": "x64",
+    "distribution": "redis",
+    "os": "linux",
+    "sha256": "ccd777a06b1de93ad9194a7f54e1aed786f983616108cb723b4944d3ff7f4b9c",
+    "url": "https://github.com/shogo82148/build-redis/releases/download/redis-8.4.9-20261205143813/redis-8.4.9-linux-x64.tar.zstd",
+    "version": "8.4.9"
+  },
+  {
+    "arch": "arm64",
+    "distribution": "redis",
+    "os": "darwin",
     "sha256": "622a19b26b97ba54cbbbc1b2daee592e2e804cc202d832772df492a2717c7456",
     "url": "https://github.com/shogo82148/build-redis/releases/download/redis-8.4.8-20261026121512/redis-8.4.8-darwin-arm64.tar.zstd",
     "version": "8.4.8"
@@ -894,6 +1054,38 @@
     "sha256": "87c20b3e6aa1812742b7c859ed739a744d0e66afd9fea5deb3fd015e4998a1fa",
     "url": "https://github.com/shogo82148/build-redis/releases/download/redis-8.4.0-20260315090648/redis-8.4.0-linux-x64.tar.zstd",
     "version": "8.4.0"
+  },
+  {
+    "arch": "arm64",
+    "distribution": "redis",
+    "os": "darwin",
+    "sha256": "d1b87ef72281922ee15f4e03e195db14b72c00ac95e9f8b256cc4705eeaa1abb",
+    "url": "https://github.com/shogo82148/build-redis/releases/download/redis-8.2.12-20261205142448/redis-8.2.12-darwin-arm64.tar.zstd",
+    "version": "8.2.12"
+  },
+  {
+    "arch": "x64",
+    "distribution": "redis",
+    "os": "darwin",
+    "sha256": "0302e6df924a357fd9e00d21ec8acba5a3358a7308cf4e972a0ea582f70972b1",
+    "url": "https://github.com/shogo82148/build-redis/releases/download/redis-8.2.12-20261205142448/redis-8.2.12-darwin-x64.tar.zstd",
+    "version": "8.2.12"
+  },
+  {
+    "arch": "arm64",
+    "distribution": "redis",
+    "os": "linux",
+    "sha256": "0117fbffdf9e9cc701c7c5e2404234f9acea98aa1c77eec70d6df422a8178fca",
+    "url": "https://github.com/shogo82148/build-redis/releases/download/redis-8.2.12-20261205142448/redis-8.2.12-linux-arm64.tar.zstd",
+    "version": "8.2.12"
+  },
+  {
+    "arch": "x64",
+    "distribution": "redis",
+    "os": "linux",
+    "sha256": "e4207df4bc158d3d8de795c6d0f70cf39580ad87552478de410025ebdd31c7c7",
+    "url": "https://github.com/shogo82148/build-redis/releases/download/redis-8.2.12-20261205142448/redis-8.2.12-linux-x64.tar.zstd",
+    "version": "8.2.12"
   },
   {
     "arch": "arm64",
