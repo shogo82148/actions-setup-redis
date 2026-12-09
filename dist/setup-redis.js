@@ -41687,6 +41687,38 @@ var valkeyVersions = [
 		arch: "arm64",
 		distribution: "valkey",
 		os: "darwin",
+		sha256: "8b53a543d0262a51dd16dc44f4ea95636a2d46336d2a69e0d11fd036cb80e44e",
+		url: "https://github.com/shogo82148/build-redis/releases/download/valkey-9.2.2-20261209140609/valkey-9.2.2-darwin-arm64.tar.zstd",
+		version: "9.2.2"
+	},
+	{
+		arch: "x64",
+		distribution: "valkey",
+		os: "darwin",
+		sha256: "339f31ecfd1bb5a29ba1e96b8dbcafe9608dddc861ad9912d9bfed39cbb17981",
+		url: "https://github.com/shogo82148/build-redis/releases/download/valkey-9.2.2-20261209140609/valkey-9.2.2-darwin-x64.tar.zstd",
+		version: "9.2.2"
+	},
+	{
+		arch: "arm64",
+		distribution: "valkey",
+		os: "linux",
+		sha256: "fe43215c4d9f5b9f254cea9d3fbdada5f7881a31f046ad92fec2d0288889c2e8",
+		url: "https://github.com/shogo82148/build-redis/releases/download/valkey-9.2.2-20261209140609/valkey-9.2.2-linux-arm64.tar.zstd",
+		version: "9.2.2"
+	},
+	{
+		arch: "x64",
+		distribution: "valkey",
+		os: "linux",
+		sha256: "50c50e63f1bcdc587a8dbcd83f516cd441c4d2c42473bbcfcd8eb4078bde3a79",
+		url: "https://github.com/shogo82148/build-redis/releases/download/valkey-9.2.2-20261209140609/valkey-9.2.2-linux-x64.tar.zstd",
+		version: "9.2.2"
+	},
+	{
+		arch: "arm64",
+		distribution: "valkey",
+		os: "darwin",
 		sha256: "ec2991750dbe61745c0e6565394a43e5a1d6cee46a890b07a5712e0d1bff57f7",
 		url: "https://github.com/shogo82148/build-redis/releases/download/valkey-9.2.1-20261126101013/valkey-9.2.1-darwin-arm64.tar.zstd",
 		version: "9.2.1"
@@ -41746,6 +41778,38 @@ var valkeyVersions = [
 		sha256: "db6ab74d6c021819856bf539418395155e81c7529cb462b701d0bbad9b7a16d3",
 		url: "https://github.com/shogo82148/build-redis/releases/download/valkey-9.2.0-20261119094907/valkey-9.2.0-linux-x64.tar.zstd",
 		version: "9.2.0"
+	},
+	{
+		arch: "arm64",
+		distribution: "valkey",
+		os: "darwin",
+		sha256: "50a199d71f0bd9377d9d6407c01964afe88f5528ecefd9b366a5fba005f8419c",
+		url: "https://github.com/shogo82148/build-redis/releases/download/valkey-9.1.5-20261209140609/valkey-9.1.5-darwin-arm64.tar.zstd",
+		version: "9.1.5"
+	},
+	{
+		arch: "x64",
+		distribution: "valkey",
+		os: "darwin",
+		sha256: "abad180b5615d2f23423f727da2aeb2cdc64553193d6c8b8425c5d8cdb1a3ab5",
+		url: "https://github.com/shogo82148/build-redis/releases/download/valkey-9.1.5-20261209140609/valkey-9.1.5-darwin-x64.tar.zstd",
+		version: "9.1.5"
+	},
+	{
+		arch: "arm64",
+		distribution: "valkey",
+		os: "linux",
+		sha256: "e88059a2818af3278e82e6b8010dbf9c5e88ac6acf0d8f410aa72f09c7003abd",
+		url: "https://github.com/shogo82148/build-redis/releases/download/valkey-9.1.5-20261209140609/valkey-9.1.5-linux-arm64.tar.zstd",
+		version: "9.1.5"
+	},
+	{
+		arch: "x64",
+		distribution: "valkey",
+		os: "linux",
+		sha256: "c4b1c586434340cd5737f53e4842b3ab54441234a0222f08d0267cba768c29f3",
+		url: "https://github.com/shogo82148/build-redis/releases/download/valkey-9.1.5-20261209140609/valkey-9.1.5-linux-x64.tar.zstd",
+		version: "9.1.5"
 	},
 	{
 		arch: "arm64",
@@ -41906,6 +41970,38 @@ var valkeyVersions = [
 		sha256: "92ca10c9a9d22fbd1ebeee2a08b2fbf43770be6cb60827c9e3516a3406a2de3a",
 		url: "https://github.com/shogo82148/build-redis/releases/download/valkey-9.1.0-20260722101141/valkey-9.1.0-linux-x64.tar.zstd",
 		version: "9.1.0"
+	},
+	{
+		arch: "arm64",
+		distribution: "valkey",
+		os: "darwin",
+		sha256: "40ed693be5cd09e8be3e8c6a95a4f3e381e410cb527b9895589625ee47da0179",
+		url: "https://github.com/shogo82148/build-redis/releases/download/valkey-9.0.9-20261209140609/valkey-9.0.9-darwin-arm64.tar.zstd",
+		version: "9.0.9"
+	},
+	{
+		arch: "x64",
+		distribution: "valkey",
+		os: "darwin",
+		sha256: "cc296070a8157093491bf0f63b7c1f6967151392387372b4f667430de40b1e52",
+		url: "https://github.com/shogo82148/build-redis/releases/download/valkey-9.0.9-20261209140609/valkey-9.0.9-darwin-x64.tar.zstd",
+		version: "9.0.9"
+	},
+	{
+		arch: "arm64",
+		distribution: "valkey",
+		os: "linux",
+		sha256: "5c6100edac45ff0565f09341fda2952ab0742fa0ad7441c8d64571d8dd2d07a2",
+		url: "https://github.com/shogo82148/build-redis/releases/download/valkey-9.0.9-20261209140609/valkey-9.0.9-linux-arm64.tar.zstd",
+		version: "9.0.9"
+	},
+	{
+		arch: "x64",
+		distribution: "valkey",
+		os: "linux",
+		sha256: "db7250ea94bd5a0d23f4072bed1f0b4d698db8af1b6a1a93f119c4e189ce27f2",
+		url: "https://github.com/shogo82148/build-redis/releases/download/valkey-9.0.9-20261209140609/valkey-9.0.9-linux-x64.tar.zstd",
+		version: "9.0.9"
 	},
 	{
 		arch: "arm64",
@@ -42194,6 +42290,38 @@ var valkeyVersions = [
 		sha256: "e56ced24fd9a2acfb418463e9177662b5c8cd8378a04f9b4b5be5ea00978fcc6",
 		url: "https://github.com/shogo82148/build-redis/releases/download/valkey-9.0.0-20260315091211/valkey-9.0.0-linux-x64.tar.zstd",
 		version: "9.0.0"
+	},
+	{
+		arch: "arm64",
+		distribution: "valkey",
+		os: "darwin",
+		sha256: "7d213051efd61849af033e743809517fe672ad000c65d0aa60c0ae521ad4a020",
+		url: "https://github.com/shogo82148/build-redis/releases/download/valkey-8.1.13-20261209140609/valkey-8.1.13-darwin-arm64.tar.zstd",
+		version: "8.1.13"
+	},
+	{
+		arch: "x64",
+		distribution: "valkey",
+		os: "darwin",
+		sha256: "d4c26a73858bb60375ea01a7dd119efe5599a9764751bb364b1f93d893e863a3",
+		url: "https://github.com/shogo82148/build-redis/releases/download/valkey-8.1.13-20261209140609/valkey-8.1.13-darwin-x64.tar.zstd",
+		version: "8.1.13"
+	},
+	{
+		arch: "arm64",
+		distribution: "valkey",
+		os: "linux",
+		sha256: "48a7926b0a345abab61077539ef00e446ce0896ea80fa7adfb1d0f0ce1b436a9",
+		url: "https://github.com/shogo82148/build-redis/releases/download/valkey-8.1.13-20261209140609/valkey-8.1.13-linux-arm64.tar.zstd",
+		version: "8.1.13"
+	},
+	{
+		arch: "x64",
+		distribution: "valkey",
+		os: "linux",
+		sha256: "7b97e84e63364e47fc7ad7bb52d4c0fee9a2cc5ba12f8a70fa1c0478b493058a",
+		url: "https://github.com/shogo82148/build-redis/releases/download/valkey-8.1.13-20261209140609/valkey-8.1.13-linux-x64.tar.zstd",
+		version: "8.1.13"
 	},
 	{
 		arch: "arm64",
@@ -42610,6 +42738,38 @@ var valkeyVersions = [
 		sha256: "647f344944c1f5ae7effc918a7a5d4a330441744823f76c3199ecff635942ddb",
 		url: "https://github.com/shogo82148/build-redis/releases/download/valkey-8.1.0-20260315091140/valkey-8.1.0-linux-x64.tar.zstd",
 		version: "8.1.0"
+	},
+	{
+		arch: "arm64",
+		distribution: "valkey",
+		os: "darwin",
+		sha256: "51d8ade7584b5eaa544bae40322c7143ecdfbd0183b0d04786332d0a8ad8980b",
+		url: "https://github.com/shogo82148/build-redis/releases/download/valkey-8.0.14-20261209140609/valkey-8.0.14-darwin-arm64.tar.zstd",
+		version: "8.0.14"
+	},
+	{
+		arch: "x64",
+		distribution: "valkey",
+		os: "darwin",
+		sha256: "d316842fabd00d07d694fbe9854a0f8ddd2f42e6b94d25065654480a7bebc457",
+		url: "https://github.com/shogo82148/build-redis/releases/download/valkey-8.0.14-20261209140609/valkey-8.0.14-darwin-x64.tar.zstd",
+		version: "8.0.14"
+	},
+	{
+		arch: "arm64",
+		distribution: "valkey",
+		os: "linux",
+		sha256: "c46319446e220b29310abfc27638dce51e056eb9d2855be877ab34e5115a3175",
+		url: "https://github.com/shogo82148/build-redis/releases/download/valkey-8.0.14-20261209140609/valkey-8.0.14-linux-arm64.tar.zstd",
+		version: "8.0.14"
+	},
+	{
+		arch: "x64",
+		distribution: "valkey",
+		os: "linux",
+		sha256: "52f7bca2ed2ac331d34bc0b1f9a13bc62d2ec7ac245bd2ec01b5e8474944010c",
+		url: "https://github.com/shogo82148/build-redis/releases/download/valkey-8.0.14-20261209140609/valkey-8.0.14-linux-x64.tar.zstd",
+		version: "8.0.14"
 	},
 	{
 		arch: "arm64",
@@ -43058,6 +43218,38 @@ var valkeyVersions = [
 		sha256: "0caab77f1184fb9190c98423787f4a7339d5461596ea1b04ef390ab708349370",
 		url: "https://github.com/shogo82148/build-redis/releases/download/valkey-8.0.0-20260315091024/valkey-8.0.0-linux-x64.tar.zstd",
 		version: "8.0.0"
+	},
+	{
+		arch: "arm64",
+		distribution: "valkey",
+		os: "darwin",
+		sha256: "71be940232d87b8e49a27734f08ec5eadf945f0112785891b15fd1bceb3cd76b",
+		url: "https://github.com/shogo82148/build-redis/releases/download/valkey-7.2.17-20261209140609/valkey-7.2.17-darwin-arm64.tar.zstd",
+		version: "7.2.17"
+	},
+	{
+		arch: "x64",
+		distribution: "valkey",
+		os: "darwin",
+		sha256: "065744f1bc8e557b54c8e6b6cd78c39f5330e9561ea73537d99af242f73f628d",
+		url: "https://github.com/shogo82148/build-redis/releases/download/valkey-7.2.17-20261209140609/valkey-7.2.17-darwin-x64.tar.zstd",
+		version: "7.2.17"
+	},
+	{
+		arch: "arm64",
+		distribution: "valkey",
+		os: "linux",
+		sha256: "ff2c8ce5ef33d05603d88747b8da3cc1f430e3229c5155af81b9bbac3ff22a0a",
+		url: "https://github.com/shogo82148/build-redis/releases/download/valkey-7.2.17-20261209140609/valkey-7.2.17-linux-arm64.tar.zstd",
+		version: "7.2.17"
+	},
+	{
+		arch: "x64",
+		distribution: "valkey",
+		os: "linux",
+		sha256: "f5a55b0ba581714cbeb7cfcecb0544e6671349c4ca7ec1ff996247b966fd55ab",
+		url: "https://github.com/shogo82148/build-redis/releases/download/valkey-7.2.17-20261209140609/valkey-7.2.17-linux-x64.tar.zstd",
+		version: "7.2.17"
 	},
 	{
 		arch: "arm64",
